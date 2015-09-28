@@ -4,10 +4,10 @@
 
 ##### Notre équipe est constitué des membres suivants : 
 
-* Angélica Baellilo Olvera aolvera163@gmail.com,
+* Angélica Olvera Badillo aolvera163@gmail.com,
 * ATTIGUI Elie elie.at@free.fr,
 * AZOUZI Marwen marwen.azouzi@gmail.com,
-* ZAKARI TOURE Izmaël ismael.zakari.toure@gmail,
+* ZAKARI TOURE Ismaël ismael.zakari.toure@gmail,
 * FAURE Adrien 
       * adrien.faure2@gmail.com 
       * 0673188027
