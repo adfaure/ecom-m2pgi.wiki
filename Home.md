@@ -2,23 +2,25 @@
 
 ### Bienvenue sur la page wiki de notre projet ECOM 2015-2016 au seins du master 2 génie informatique 
 
-##### Notre équipe est constitué des membres suivants : 
+##### Notre équipe est constituée des membres suivants : 
 
 * Angélica Olvera Badillo aolvera163@gmail.com,
 * ATTIGUI Elie elie.at@free.fr,
-* AZOUZI Marwen marwen.azouzi@gmail.com,
-* ZAKARI TOURE Ismaël ismael.zakari.toure@gmail,
+* AZOUZI Marwen
+      * marwen.azouzi@gmail.com
+      * 0782844687
+* ZAKARI TOURE Ismaël ismael.zakari.toure@gmail.com,
 * FAURE Adrien 
       * adrien.faure2@gmail.com 
       * 0673188027
 
 ##### Le projet
-Pour remplir les objectifs, nous avons décidé de créer un site de vente en ligne de photographies. Le site propose un modèle de vente C2C (cutomer to customer)  avec modérations des photographies avant la mise en disposition dans le catalogue du site. Les photographies, une fois achetés, serons téléchargeable à volonté par les clients sur le site. 
+Pour remplir les objectifs, nous avons décidé de créer un site de vente en ligne de photographies. Le site propose un modèle de vente C2C (cutomer to customer) avec modérations des photographies avant la mise en disposition dans le catalogue du site. Les photographies, une fois achetées, serons téléchargeables à volonté par les clients sur le site. 
 
 ##### Méthodes et Technologies
 
-Il nous est imposé d'appliquer la méthode scrum. Nous avons choisis de changer le scrum master à chaque début de nouveau sprint, afin que chacun des membres de l'équipes éxpérimente au maximum la méthode scrum. 
+Il nous est imposé d'appliquer la méthode d'organisation de développement de produits Scrum. Nous avons choisi de changer le scrum master à chaque début de nouveau sprint, afin que chacun des membres de l'équipe expérimenté au maximum la méthode scrum. 
 
-L'application est une application web java, dont els objectif sont : 
-* Un serveur d'application utilisant un container d'EJB ainsi qu'une base de donnée.
-* Un Serveur de servlet permetant d'acceder à l'application et de fournir un service web.
+L'application est une application web java, dont les objectifs sont : 
+* Un serveur d'application utilisant un container d'EJB ainsi qu'une base de données.
+* Un Serveur de servlet permettant d'accéder à l'application et de fournir un service web.
