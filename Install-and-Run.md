@@ -22,13 +22,13 @@ Une fois le serveur en amrche aller à l'url localhost:8080. Si vous avez la pag
 #####ligne de commande
 ensuite si vous êtes en ligne de commande (via un terminal ou le power shell sous windows )
 `$mvn install`
-si vous à la suite de la procédure vous avez marqué build succes, c'est parfait.
-Retourner sur l'interface d'administration du serveur et selectionnez l'onglet "Deployment". A droite, cliquez sur add et allez cherché le fichier ecom-ear normalement situé dans le dossier ECOM-M2PGI/ecom/ecom-ear/target.
+Si vous avez BUILD SUCCES dans votre terminal à la fin de l'instalation, c'est parfait.
+Retourner sur l'interface d'administration du serveur et selectionnez l'onglet "Deployment". A droite, cliquez sur add et allez cherché le fichier ecom-ear normalement situé dans le dossier ECOM-M2PGI/ecom/ecom-ear/target/.
 Maintenant allez à l'url `localhost:8080/ecom-web/hello`. Si vous voyer afficher hello world ! c'est que l'applciation est déployé.
 
 #####sous eclipse
 fichier -> import -> maven project
-clickez droit sur le dossier ear, et seletionné run on server. Normalement vous aller devoir configurer un server wildfly 9 (il suffit juste de renseigné la racine du server) et cliquez next. Normalement l'application devrais être automatiquement déployé et un navigateur va se lancer. (pensez à allé à l'url ecom-web/hello )
+clickez droit sur le dossier ear, et seletionnez run on server. Normalement vous devriez devoir configurer un server wildfly 9 (il suffit juste de renseigner la racine du server) et cliquez next. Normalement l'application devrais être automatiquement déployé et un navigateur va se lancer. (pensez à aller à l'url ecom-web/hello)
 
 ### Postgres
 Work in progress
