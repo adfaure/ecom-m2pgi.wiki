@@ -1,0 +1,36 @@
+#Installation
+
+## Prérequis
+Pour lancer le projet il vous faudra les outils suivants : 
+* maven (3) - disponible ici : https://maven.apache.org  
+* wildfly 9 - http://wildfly.org/downloads/ (version 9.0.1.FINAL)
+* Java 7/8 
+* Postgres SQL - http://www.postgresql.org/download/ (version 9.4) 
+    - mais je n'ai pas testé sous windows, à vous d'expérimenter :)
+* git mais ça normalement c'est bon
+
+## installation
+###Dépot git
+tout dabors il faudra cloner le dépot git :
+ `$git clone https://github.com/oldDadou/ECOM-M2PGI`
+###Server wildfly 9
+C'est le serveur d'application qui servira au déploiement du fichier ear compilé par eclipse/maven
+vous devez le télécharger et le mettre dans un dossier de votre choix (en général /opt/ sous unix)
+Ensuite pour lancer le server aller dans le dossier bin du server wildfly il faut lancer l'éxécutable standalone.(sh/exe). mais d'abors pensez à ajouter un utilisateur de type management (via l'éxécutable add-user.exe ). 
+Une fois le serveur en amrche aller à l'url localhost:8080. Si vous avez la page d'acceuil du server c'est gagné. Vous pouvez normalement vous connecter à l'interface d'administration via l'url localhost:8080.
+
+#####ligne de commande
+ensuite si vous êtes en ligne de commande (via un terminal ou le power shell sous windows )
+`$mvn install`
+si vous à la suite de la procédure vous avez marqué build succes, c'est parfait.
+Retourner sur l'interface d'administration du serveur et selectionnez l'onglet "Deployment". A droite, cliquez sur add et allez cherché le fichier ecom-ear normalement situé dans le dossier ECOM-M2PGI/ecom/ecom-ear/target.
+Maintenant allez à l'url `localhost:8080/ecom-web/hello`. Si vous voyer afficher hello world ! c'est que l'applciation est déployé.
+
+#####sous eclipse
+fichier -> import -> maven project
+clickez droit sur le dossier ear, et seletionné run on server. Normalement vous aller devoir configurer un server wildfly 9 (il suffit juste de renseigné la racine du server) et cliquez next. Normalement l'application devrais être automatiquement déployé et un navigateur va se lancer. (pensez à allé à l'url ecom-web/hello )
+
+### Postgres
+Work in progress
+
+
