@@ -36,7 +36,11 @@ Alors, pour la bd c'est un peu plus compliqué.
 Il faut d'abors installer postgres (malheureusement je ne sais pas faire sous windows ... pour le moment ). 
 Sous linux j'ai simplement suivis ce tutoriel : http://www.postgresql.org/download/linux/ubuntu/
 #### setup
+##### serveur
 ensuite, c'est la que ca deviens délicat. Pour ce connecter à la base de donné, les ejb on besoin d'une data source qui spécifiera le nom de l'objet de persistence ainsi que l'url à la base de donné et un driver. 
 Il faudra donc installer manuellement le driver dans le server wildfly. Ensuite ( et je ne sais pas pourquoi ), il faudra aller dans la configuration du serveur et modifier le fichier standalone.xml pour lui indiquer la data source et les drivers. C'est fastidieu et pas évident ... 
 J'ai suivis ce tutoriel qui explique bien comment procéder : https://gesker.wordpress.com/2015/03/13/postgresql-datasource-and-xadatasource-on-wildfly-8-2-0/
+##### base de donnée
+vous allez devoir créer un base de donné ecom appartenant à l'user postgres et avec comme mots de passe postgres.  et lancer le script de création situé dans le repo à `/scripts/database/`
+une fois l'installation terminé, lancez le serveur, normalement vous verrez apparaitre "hello world" à la apge habituelle. vérifier dans la bdd grace à un `select * from entity`.
 
