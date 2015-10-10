@@ -31,6 +31,12 @@ fichier -> import -> maven project
 clickez droit sur le dossier ear, et seletionnez run on server. Normalement vous devriez devoir configurer un server wildfly 9 (il suffit juste de renseigner la racine du server) et cliquez next. Normalement l'application devrais être automatiquement déployé et un navigateur va se lancer. (pensez à aller à l'url ecom-web/hello)
 
 ### Postgres
-Work in progress
-
+####instalation
+Alors, pour la bd c'est un peu plus compliqué. 
+Il faut d'abors installer postgres (malheureusement je ne sais pas faire sous windows ... pour le moment ). 
+Sous linux j'ai simplement suivis ce tutoriel : http://www.postgresql.org/download/linux/ubuntu/
+#### setup
+ensuite, c'est la que ca deviens délicat. Pour ce connecter à la base de donné, les ejb on besoin d'une data source qui spécifiera le nom de l'objet de persistence ainsi que l'url à la base de donné et un driver. 
+Il faudra donc installer manuellement le driver dans le server wildfly. Ensuite ( et je ne sais pas pourquoi ), il faudra aller dans la configuration du serveur et modifier le fichier standalone.xml pour lui indiquer la data source et les drivers. C'est fastidieu et pas évident ... 
+J'ai suivis ce tutoriel qui explique bien comment procéder : https://gesker.wordpress.com/2015/03/13/postgresql-datasource-and-xadatasource-on-wildfly-8-2-0/
 
