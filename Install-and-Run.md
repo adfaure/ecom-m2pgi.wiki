@@ -20,7 +20,7 @@ Ensuite pour lancer le server aller dans le dossier bin du server wildfly, il fa
 Une fois le serveur en marche aller à l'url localhost:8080. Si vous avez la page d'accueil du server c'est gagné. Vous pouvez normalement vous connecter à l'interface d'administration via l'url localhost:8080.
 
 #####Ligne de commande
-ensuite si vous êtes en ligne de commande (via un terminal ou le power shell sous windows )
+Ensuite si vous êtes en ligne de commande (via un terminal ou le power shell sous windows )
 `$mvn install`
 Si vous avez BUILD SUCCES dans votre terminal à la fin de l'installation, c'est parfait.
 Retourner sur l'interface d'administration du serveur et sélectionner l'onglet "Deployment". A droite, cliquez sur add et aller chercher le fichier ecom-ear normalement situé dans le dossier ECOM-M2PGI/ecom/ecom-ear/target/.
