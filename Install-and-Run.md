@@ -37,7 +37,7 @@ Il faut d'abord installer postgres (malheureusement je ne sais pas faire sous wi
 Sous linux j'ai simplement suivi ce tutoriel : http://www.postgresql.org/download/linux/ubuntu/
 #### Setup
 ##### Serveur
-Ensuite, c'est là que ça devient délicat. Pour se connecter à la base de donnée, les ejb on besoin d'une data source qui spécifiera le nom de l'objet de persistance ainsi que l'url à la base de donnée et un driver. 
+Ensuite, c'est là que ça devient délicat. Pour se connecter à la base de données, les ejb on besoin d'une data source qui spécifiera le nom de l'objet de persistance ainsi que l'url à la base de données et un driver. 
 Il faudra donc installer manuellement le driver dans le server wildfly. Ensuite (et je ne sais pas pourquoi ), il faudra aller dans la configuration du serveur et modifier le fichier standalone.xml pour lui indiquer la data source et les drivers. C'est fastidieux et pas évident ... 
 J'ai suivi ce tutoriel qui explique bien comment procéder : https://gesker.wordpress.com/2015/03/13/postgresql-datasource-and-xadatasource-on-wildfly-8-2-0/
 ##### Base de données
