@@ -21,7 +21,7 @@ Une fois le serveur en marche aller à l'url localhost:8080. Si vous avez la pag
 
 #####Ligne de commande
 Ensuite si vous êtes en ligne de commande (via un terminal ou le power shell sous windows )
-`$mvn install`
+`$mvn install`.
 Si vous avez BUILD SUCCES dans votre terminal à la fin de l'installation, c'est parfait.
 Retourner sur l'interface d'administration du serveur et sélectionner l'onglet "Deployment". A droite, cliquez sur add et aller chercher le fichier ecom-ear normalement situé dans le dossier ECOM-M2PGI/ecom/ecom-ear/target/.
 Maintenant aller à l'url `localhost:8080/ecom-web/hello`. Si vous voyez affiché: hello world ! c'est que l'application est déployée.
