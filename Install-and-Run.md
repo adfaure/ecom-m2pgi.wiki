@@ -42,5 +42,5 @@ Il faudra donc installer manuellement le driver dans le server wildfly. Ensuite 
 J'ai suivi ce tutoriel qui explique bien comment procéder : https://gesker.wordpress.com/2015/03/13/postgresql-datasource-and-xadatasource-on-wildfly-8-2-0/
 ##### Base de données
 Vous allez devoir créer une base de données ecom appartenant à l'user postgres et avec comme mot de passe postgres. Puis lancer le script de création situé dans le repo à `/scripts/database/`
-Une fois l'installation terminée, lancer le serveur, normalement vous verrez apparaitre "hello world" à la page habituelle. Vérifier dans la bdd grâce à un `select * from entity`.
+Une fois l'installation terminée, lancer le serveur, normalement vous verrez apparaître "hello world" à la page habituelle. Vérifier dans la bdd grâce à un `select * from entity`.
 
