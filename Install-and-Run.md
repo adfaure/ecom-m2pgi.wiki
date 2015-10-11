@@ -17,18 +17,18 @@ tout d'abord, il faudra cloner le dépôt git :
 C'est le serveur d'application qui servira au déploiement du fichier ear compilé par eclipse/maven,
 vous devez le télécharger et le mettre dans un dossier de votre choix (en général /opt/ sous unix).
 Ensuite pour lancer le server aller dans le dossier bin du server wildfly, il faut lancer l'exécutable standalone.(sh/exe). Mais d'abord, penser à ajouter un utilisateur de type management (via l'exécutable add-user.exe ). 
-Une fois le serveur en marche aller à l'url `localhost:8080`. Si vous avez la page d'accueil du server c'est gagné. Vous pouvez normalement vous connecter à l'interface d'administration via l'url localhost:8080.
+Une fois le serveur en marche aller à l'url `localhost:8080`. Si vous avez la page d'accueil du server c'est gagné. Vous pouvez normalement vous connecter à l'interface d'administration via l'url `localhost:8080`.
 
 #####Ligne de commande
 Ensuite si vous êtes en ligne de commande (via un terminal ou le power shell sous windows )
 `$mvn install`.
 Si vous avez BUILD SUCCES dans votre terminal à la fin de l'installation, c'est parfait.
-Retourner sur l'interface d'administration du serveur et sélectionner l'onglet "Deployment". A droite, cliquez sur add et aller chercher le fichier ecom-ear normalement situé dans le dossier ECOM-M2PGI/ecom/ecom-ear/target/.
-Maintenant aller à l'url `localhost:8080/ecom-web/hello`. Si vous voyez affiché: hello world ! c'est que l'application est déployée.
+Retourner sur l'interface d'administration du serveur et sélectionner l'onglet "Deployment". A droite, cliquez sur add et aller chercher le fichier ecom-ear normalement situé dans le dossier `ECOM-M2PGI/ecom/ecom-ear/target/`.
+Maintenant aller à l'url `localhost:8080/ecom-web/hello`. Si vous voyez affiché `hello world !` c'est que l'application est déployée.
 
 #####Sous eclipse
 fichier -> import -> maven project
-clic droit sur le dossier ear, et sélectionner run on server. Normalement vous devez configurer un server wildfly 9 (il suffit juste de renseigner la racine du server) et cliquez next. Normalement l'application devrait être automatiquement déployée et un navigateur va se lancer. (penser à aller à l'url ecom-web/hello)
+clic droit sur le dossier ear, et sélectionner run on server. Normalement vous devez configurer un server wildfly 9 (il suffit juste de renseigner la racine du server) et cliquez next. Normalement l'application devrait être automatiquement déployée et un navigateur va se lancer. (penser à aller à l'url `ecom-web/hello`)
 
 ### Postgres
 ####Installation
