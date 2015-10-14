@@ -23,8 +23,9 @@ vous devez le télécharger et le mettre dans un dossier de votre choix (en gén
 Ensuite pour lancer le server aller dans le dossier bin du server wildfly, il faut lancer l'exécutable standalone.(sh/exe). Mais d'abord, penser à ajouter un utilisateur de type management (via l'exécutable add-user.exe ). 
 Une fois le serveur en marche aller à l'url . Si vous avez la page d'accueil du server c'est gagné. Vous pouvez normalement vous connecter à l'interface d'administration via l'url `localhost:8080`.
 
-Sous Windows, surtout si vous êtes joueur, il est possible que certains ports soient déjà liés à Nvidia, ce qui empêchera certains services Wildfly de fonctionner (comme l'interface d'administration du serveur...). Pour régler ce problème, une méthode est de déterminer un offset des numéros de ports en configurant le fichier `\wildfly-9.0.1.Final\wildfly-9.0.1.Final\standalone\configuration\standalone.xml`.
-La ligne 395 devrait être celle-ci `<socket-binding-group name="standard-sockets" default-interface="public" port-offset="${jboss.socket.binding.port-offset:0}">`, remplacer le 0 de la fin de la ligne par 100 a permis un fonctionnement normal chez moi (Le serveur est alors à `localhost:8180`, tous les ports de celui-ci étant décalés de 100).
+Sous Windows, surtout si vous êtes joueur, il est possible que certains ports soient déjà liés à Nvidia, ce qui empêchera certains services Wildfly de fonctionner (comme l'interface d'administration du serveur...).
+Pour régler ce problème, une méthode est de déterminer un offset des numéros de ports en configurant le fichier `\wildfly-9.0.1.Final\wildfly-9.0.1.Final\standalone\configuration\standalone.xml`.
+La ligne 395 devant être celle-ci `<socket-binding-group name="standard-sockets" default-interface="public" port-offset="${jboss.socket.binding.port-offset:0}">`, remplacer le 0 de la fin de la ligne par 100 a permis un fonctionnement normal chez moi (Le serveur est alors à `localhost:8180`, tous les ports de celui-ci étant décalés de 100).
 Il est aussi envisageable de le faire en ligne de commande, [voir ici parmi d'autres détails](http://www.mastertheboss.com/jboss-server/jboss-configuration/configuring-port-offset-on-jboss-as-wildfly).
 
 #####Ligne de commande
