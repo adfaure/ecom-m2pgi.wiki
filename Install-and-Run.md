@@ -8,10 +8,9 @@ Pour lancer le projet, il vous faudra les outils suivants :
 * Postgres SQL - http://www.postgresql.org/download/ (version 9.4) 
     - mais je n'ai pas testé sous windows, à vous d'expérimenter :)
 * git mais ça normalement c'est bon
-* nodejs npm et bower pour les dépendances javascripts.
+* nodejs npm et browserify pour les dépendances javascripts.
      * https://nodejs.org/en/ 
      * https://www.npmjs.com/
-     * http://bower.io/
  
 ## Installation
 ###Dépôt git
@@ -54,6 +53,30 @@ Vous allez devoir créer une base de données ecom appartenant à l'user postgre
 Une fois l'installation terminée, lancer le serveur, normalement vous verrez apparaître "hello world" à la page habituelle. Vérifier dans la bdd grâce à un `select * from entity`.
 
 ### Angular
+
 Enfin ! La partie sexy du projet. 
-Donc c'est pas difficile. Il faut installer nodejs et npm (qui est le gestionnaire de dépendance de nodejs). Ensuite il faut installer bower qui est un logiciel de gestion de dépendences clientes (en gros le javascript). Une fois tout installé, il vous suffit d'aller dans le dossier `ecom/ecom-web/.../webbapp/js/` (en ligne de commande, power shell pour windows ) et de faire `bower install`. Une fois la commande éxécuté normalement vous derviez avoir un dossier bower_components qui contient toutes les dépendences de notre projet (donc angular et requireJS). 
-C'est fini il suffit de lancer le server et d'aller à l'url http://localhost/8080/ecom-web/  
+Donc c'est pas difficile. Il faut installer nodejs et npm (qui est le gestionnaire de dépendance de nodejs). Ensuite il faut installer browserify, qui permet de compacter les sources javascripts et de créer un seul fichier de source. comme ca, on peut coder de façon modulaire et minimiser le fichier html (ne pas devoir ajouter 3 fichier chaque nouveau controlleurs etc).
+
+#### Installationr
+
+Il faut d'abords installer npm.
+
+il faut installer broweserify : `$ [sudo]npm install -g browserify`.
+
+Ensuite allez dans le dossier webbApp et faite npm install. A la façon de maven, npm va telechager vos sources et les placer dans un dossier appelé node_modules.
+
+
+#### WebApp
+
+vous constaterez que le dossier webbapp (ecom-web/srm/main/webapp) est un projet à part entière. Personellement je l'ouvre avec webstorm. lorsque que vous voulez tester votre code javascript, il faut malheureusement passer par quelques étapes. 
+
+`$ pwd` 
+
+/path/to/ECOM-M2PGI/ecom-web/src/main/webapp
+
+`$ browserify js/main.js -o js/app.js` : cette commande generera le fichier js/app.js à partir de votre main.js
+
+ensuite il est possible de redéployer le projet normalement.
+
+
+     
