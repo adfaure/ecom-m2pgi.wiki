@@ -23,6 +23,6 @@ Pour remplir les objectifs, nous avons décidé de créer un site de vente en li
 
 Il nous est imposé d'appliquer la méthode d'organisation de développement de produits Scrum. Nous avons choisi de changer le scrum master à chaque début de nouveau sprint, afin que chacun des membres de l'équipe expérimente au maximum la méthode scrum. 
 
-L'application est une application web java, dont les objectifs sont : 
+L'application est une application web java (RESTful), dont les objectifs sont : 
 * Un serveur d'application utilisant un container d'EJB ainsi qu'une base de données.
 * Un Serveur de servlet permettant d'accéder à l'application et de fournir un service web.
