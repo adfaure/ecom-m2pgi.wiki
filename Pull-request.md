@@ -20,4 +20,30 @@ Toutes les commandes necessaire sont présentes.
 2) verifier que nous somme bien sur notre nouvelle branch 
 `git branch`. A partir de ce moment les commits que vous aller faire serons sur la branche avec une étoile. **Il est important d'être sur la branch consacrer à votre feature avant de commiter**. 
 
-3)  git push origin [name_of_your_new_branch]
+3) Une fois votre tache fini il suffit de pusher sur le depot : 
+`git push origin ma_feature` 
+
+4) Il faut ensuite creer une pull request. aller à l'url https://github.com/oldDadou/ECOM-M2PGI/pulls. Ensuite clicker sur CREATE PULL request en VERT. 
+Choisir comme base master et comme compare votre branch.
+
+5) Voila !
+
+# Les commits 
+
+Même si nous en faisant des branches/pull requests nous décomposons notre code de facon à avoir sur la branch master une version stable. Je voulais faire une petit mots sur les commit. 
+
+1) Pas de troll svp dans les commit (ou peut XD) 
+
+2) Expliquer de façon claire et concsise ce que vous avez fait "fixed bug in something", "added controller for " etc.
+
+3) En anglais (c'est plus la classe ;)
+
+4) Un commit est une version stable, pas 50 commits par feature (si possible)
+
+5) Un commit si vous avez modifié un comportement global (modification d'un fichier de conf, ajout d'une librairie etc)
+
+
+## Conclusion
+
+A la fin de ECOM je changerai le depot en dépot public. Les contritions que vous aurais apporté serons donc visible pas tout le monde. Soyez serieux , ce sera un plus pour votre profil. 
+  
