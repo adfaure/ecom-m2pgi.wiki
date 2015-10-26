@@ -3,7 +3,7 @@
 ## Introduction
 Pour faire simple, lorsque vous allez prendre une tâche dans Trello, vous allez créer une branche. 
 Le nom de la branche n'est pas très important **tant qu'il reste fidèle à la feature**.
-Une fois que vous avez fini (ou estimez avoir fini votre taches) vous allez mettre votre feature en test (dans Trello) et ensuite créer une [pull request](https://github.com/oldDadou/ECOM-M2PGI/pulls). 
+Une fois que vous avez fini (ou estimez avoir fini votre tâche) vous allez mettre votre feature en test (dans Trello) et ensuite créer une [pull request](https://github.com/oldDadou/ECOM-M2PGI/pulls). 
 Ainsi lorqu'une personne va tester votre ajout, elle va pouvoir tirer le dépot et se mettre à jour sur la branche en question. Les défauts ou modifications trouvées feront l'objet de checklist dans Trello. Si la tâche est validée, alors on peut valider la pull request et merger la branche de la feature et la branche principale.
 Si jamais les tests ne passent pas (et ça arrive ...), il faut bien sûr les corriger et continuer à commiter les modifications sur votre nouvelle branche. Dès que les tests passent, on peut alors merger.      
 
