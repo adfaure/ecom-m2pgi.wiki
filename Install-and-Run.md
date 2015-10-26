@@ -70,7 +70,7 @@ Ensuite allez dans le dossier webApp et faites npm install. A la façon de maven
 
 Vous constaterez que le dossier webapp (ecom-web/srm/main/webapp) est un projet à part entière. Personnellement je l'ouvre avec webstorm. Lorsque vous voudrez tester votre code javascript, il faut malheureusement passer par quelques étapes. 
 
-`$ pwd /path/to/ECOM-M2PGI/ecom-web/src/main/webapp
+`$ pwd /path/to/ECOM-M2PGI/ecom-web/src/main/webapp`
 
 `$ browserify js/main.js -o js/app.js` : cette commande générera le fichier js/app.js à partir de votre main.js
 
