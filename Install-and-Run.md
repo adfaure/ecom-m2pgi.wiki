@@ -59,16 +59,16 @@ Donc c'est pas difficile. Il faut installer nodejs et npm (qui est le gestionnai
 
 #### Installation
 
-Il faut d'abords installer npm.
+Il faut d'abord installer npm.
 
-il faut installer browserify : `$ [sudo]npm install -g browserify`.
+Puis installer browserify : `$ [sudo]npm install -g browserify`.
 
-Ensuite allez dans le dossier webApp et faite npm install. A la façon de maven, npm va telechager vos sources et les placer dans un dossier appelé node_modules.
+Ensuite allez dans le dossier webApp et faites npm install. A la façon de maven, npm va télécharger vos sources et les placer dans un dossier appelé node_modules.
 
 
 #### WebApp
 
-vous constaterez que le dossier webapp (ecom-web/srm/main/webapp) est un projet à part entière. Personnellement je l'ouvre avec webstorm. lorsque que vous voulez tester votre code javascript, il faut malheureusement passer par quelques étapes. 
+Vous constaterez que le dossier webapp (ecom-web/srm/main/webapp) est un projet à part entière. Personnellement je l'ouvre avec webstorm. Lorsque vous voudrez tester votre code javascript, il faut malheureusement passer par quelques étapes. 
 
 `$ pwd` 
 
@@ -76,7 +76,7 @@ vous constaterez que le dossier webapp (ecom-web/srm/main/webapp) est un projet 
 
 `$ browserify js/main.js -o js/app.js` : cette commande générera le fichier js/app.js à partir de votre main.js
 
-ensuite il est possible de redéployer le projet normalement.
+il est ensuite possible de redéployer le projet normalement.
 
 
      
