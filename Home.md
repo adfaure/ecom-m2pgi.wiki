@@ -1,6 +1,6 @@
 #ECOM
 
-### Bienvenue sur la page wiki de notre projet ECOM 2015-2016 au seins du master 2 génie informatique 
+### Bienvenue sur la page wiki de notre projet ECOM 2015-2016 au sein du master 2 génie informatique 
 
 ##### Notre équipe est constituée des membres suivants : 
 
