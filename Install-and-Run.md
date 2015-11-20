@@ -52,6 +52,8 @@ J'ai suivi ce tutoriel qui explique bien comment procéder : https://gesker.word
 Vous allez devoir créer une base de données ecom appartenant à l'user postgres et avec comme mot de passe postgres. Puis lancer le script de création situé dans le repo à `/scripts/database/`
 Une fois l'installation terminée, lancer le serveur, normalement vous verrez apparaître "hello world" à la page habituelle. Vérifier dans la bdd grâce à un `select * from entity`.
 
+La plupart des méthodes pour créer une base de données ecom nécessite d'obtenir les droits root, ce qui n'est pas toujours possible, notamment sur les machines de la fac. Il existe néanmoins un moyen simple décrit par ce tutoriel. http://blog.endpoint.com/2013/06/installing-postgresql-without-root.html (l'utilisateur par défaut pour se connecter à la base de données par défaut postgres est alors votre login.)
+
 ### Angular
 
 Enfin ! La partie sexy du projet. 
