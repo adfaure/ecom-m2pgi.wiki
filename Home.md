@@ -11,7 +11,9 @@
 * AZOUZI Marwen
       * marwen.azouzi@gmail.com
       * 0782844687
-* ZAKARI TOURE Ismaël ismael.zakari.toure@gmail.com,
+* ZAKARI TOURE Ismaël 
+      * ismael.zakari.toure@gmail.com
+      * 0634384923
 * FAURE Adrien 
       * adrien.faure2@gmail.com 
       * 0673188027
