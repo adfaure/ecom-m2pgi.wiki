@@ -6,17 +6,10 @@
 
 * Angélica Olvera Badillo aolvera163@gmail.com,
 * Attigui Elie 
-      * elie.at@free.fr
-      * 0643218274
 * AZOUZI Marwen
-      * marwen.azouzi@gmail.com
-      * 0782844687
 * ZAKARI TOURE Ismaël 
-      * ismael.zakari.toure@gmail.com
-      * 0634384023
 * FAURE Adrien 
-      * adrien.faure2@gmail.com 
-      * 0673188027
+
 
 ##### Le projet
 Pour remplir les objectifs, nous avons décidé de créer un site de vente en ligne de photographies. Le site propose un modèle de vente C2C (customer to customer) avec modération des photographies avant la mise en disposition dans le catalogue du site. Les photographies, une fois achetées, seront téléchargeables à volonté par les clients sur le site. 
