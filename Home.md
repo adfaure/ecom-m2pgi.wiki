@@ -4,7 +4,7 @@
 
 ##### Notre équipe est constituée des membres suivants : 
 
-* Angélica Olvera Badillo aolvera163@gmail.com,
+* Angélica Olvera Badillo
 * Attigui Elie 
 * AZOUZI Marwen
 * ZAKARI TOURE Ismaël 
